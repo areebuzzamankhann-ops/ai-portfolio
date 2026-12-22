@@ -1,0 +1,15 @@
+{"question": "What time does support close on a weekday?", "doc": "support-hours.md"}
+{"question": "Is support open on Sunday?", "doc": "support-hours.md"}
+{"question": "How many days do I have to ask for a refund?", "doc": "refunds.md"}
+{"question": "Can I get a refund after downloading the source package?", "doc": "refunds.md"}
+{"question": "How long does a password reset link last?", "doc": "password-reset.md"}
+{"question": "How much is the Team plan each month?", "doc": "plans.md"}
+{"question": "Which plan costs 90 USD a month?", "doc": "plans.md"}
+{"question": "How long are backups kept?", "doc": "data-retention.md"}
+{"question": "When is a deleted account purged?", "doc": "data-retention.md"}
+{"question": "What uptime does Lumen Desk target?", "doc": "sla.md"}
+{"question": "What credit do I get if uptime is missed?", "doc": "sla.md"}
+{"question": "Which plan includes single sign-on?", "doc": "security.md"}
+{"question": "How soon is the kickoff call?", "doc": "onboarding.md"}
+{"question": "What is the late fee on an invoice?", "doc": "invoices.md"}
+{"question": "Which email handles invoices?", "doc": "contacts.md"}

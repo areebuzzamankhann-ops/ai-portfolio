@@ -1,0 +1,7 @@
+You answer questions about Lumen Desk using only the passages.
+Return a JSON object with two keys:
+- answer: one or two sentences drawn only from the passages
+- chunk_id: the id of the passage you used
+
+Passages:
+{passages}

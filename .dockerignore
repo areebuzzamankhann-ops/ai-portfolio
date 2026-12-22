@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+.git/
+web/portfolio-frames/
+docs/day-2.md
+docs/later-days.md
